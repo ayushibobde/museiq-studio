@@ -1,0 +1,37 @@
+[
+  {
+    "id": "kb-001",
+    "title": "Creative Apps Challenge Context",
+    "source": "Demo Challenge Brief",
+    "tags": ["creative apps", "github copilot", "challenge", "submission"],
+    "content": "A strong creative app should demonstrate novelty, clear user value, thoughtful UX, documented GitHub Copilot usage, and at least one Microsoft IQ intelligence layer."
+  },
+  {
+    "id": "kb-002",
+    "title": "Foundry IQ Pattern",
+    "source": "MuseIQ Demo Knowledge Layer",
+    "tags": ["foundry iq", "grounding", "citations", "knowledge"],
+    "content": "Foundry IQ-style apps should retrieve grounded knowledge from trusted sources, preserve permissions, cite context, and reduce hallucination before generation."
+  },
+  {
+    "id": "kb-003",
+    "title": "Creative Pack Quality Guide",
+    "source": "MuseIQ Product Notes",
+    "tags": ["story", "visual", "social", "game", "creative pack"],
+    "content": "A useful creative pack should include a memorable concept, audience-specific story hook, visual direction, copy examples, interactive experience idea, and practical implementation notes."
+  },
+  {
+    "id": "kb-004",
+    "title": "Responsible AI Guardrails",
+    "source": "MuseIQ Safety Notes",
+    "tags": ["security", "privacy", "responsible ai", "demo data"],
+    "content": "Hackathon demos should avoid secrets, customer data, production credentials, PII, confidential company data, and unapproved internal projects. Use demo data and environment variables."
+  },
+  {
+    "id": "kb-005",
+    "title": "Copilot Development Evidence",
+    "source": "MuseIQ Build Notes",
+    "tags": ["copilot", "documentation", "developer workflow"],
+    "content": "Documenting Copilot prompts, accepted suggestions, debugging conversations, and refactoring assistance helps evaluators understand meaningful AI-assisted development."
+  }
+]

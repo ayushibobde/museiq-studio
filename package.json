@@ -1,0 +1,23 @@
+{
+  "name": "museiq-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MuseIQ Studio - AI-powered creative workspace built for Microsoft League Creative Apps challenge.",
+  "workspaces": [
+    "server",
+    "web",
+    "mcp-server"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev -w server\" \"npm run dev -w web\"",
+    "build": "npm run build -w web",
+    "start": "npm run start -w server",
+    "mcp": "npm run start -w mcp-server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
